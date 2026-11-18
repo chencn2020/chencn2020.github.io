@@ -6,7 +6,7 @@
 <ul class="news-timeline">
   <li class="news-timeline__item">
     <span class="news-meta">
-      <span class="news-date">2026</span>
+      <span class="news-date">09/2026</span>
       <span class="news-sep">-</span>
       <span class="news-tag news-tag--paper"><i class="fas fa-file-alt" aria-hidden="true"></i>Paper:</span>
     </span>
