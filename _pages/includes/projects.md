@@ -1,5 +1,6 @@
 # 🏆 Projects
 
+<span class="anchor" id="oppo-projects"></span>
 <div class="year-badge">
     <b style="color:rgb(46, 108, 57)">OPPO</b>
 </div>

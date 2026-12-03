@@ -1,4 +1,5 @@
 
+<span class="anchor" id="promptiqa"></span>
 <div class='paper-box'>
 <div class='paper-box-image-text'>
 <div class='paper-box-image'><div><div class="badge">ECCV 2024</div><img src='images/publications/PromptIQA.png' alt="sym" width="100%"></div></div>

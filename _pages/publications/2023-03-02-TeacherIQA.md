@@ -1,4 +1,5 @@
 
+<span class="anchor" id="teacheriqa"></span>
 <div class='paper-box'>
 <div class='paper-box-image-text'>
 <div class='paper-box-image'><div><div class="badge">ACCV 2022</div><img src='images/publications/teacherIQA.png' alt="sym" width="100%"></div></div>

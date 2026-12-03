@@ -4,6 +4,7 @@
 <div class="year-badge">
   <b>Image Quality Assessment</b>
 </div>
+- 🖼️ [Q-Seg (AAAI 2027)](https://github.com/chencn2020/Q-SEG) ![GitHub stars](https://img.shields.io/github/stars/chencn2020/Q-SEG?style=social) ![GitHub forks](https://img.shields.io/github/forks/chencn2020/Q-SEG?style=social)
 - 💯 [SimpleIQA](https://github.com/chencn2020/SimpleIQA)  ![GitHub Repo stars](https://img.shields.io/github/stars/chencn2020/SimpleIQA?style=social)  ![GitHub forks](https://img.shields.io/github/forks/chencn2020/SimpleIQA?style=social)
 - 🚀 [SEAGULL](https://github.com/chencn2020/Seagull)  ![GitHub Repo stars](https://img.shields.io/github/stars/chencn2020/Seagull?style=social)  ![GitHub forks](https://img.shields.io/github/forks/chencn2020/Seagull?style=social)
 - 📱 [MobileIQA (ECCVW2024)](https://github.com/chencn2020/MobileIQA) ![GitHub stars](https://img.shields.io/github/stars/chencn2020/MobileIQA?style=social) ![GitHub forks](https://img.shields.io/github/forks/chencn2020/MobileIQA?style=social)

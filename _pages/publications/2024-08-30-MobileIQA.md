@@ -1,4 +1,5 @@
 
+<span class="anchor" id="mobileiqa"></span>
 <div class='paper-box'>
 <div class='paper-box-image-text'>
 <div class='paper-box-image'><div><div class="badge">ECCVW 2024</div><img src='images/publications/MobileIQA.jpg' alt="sym" width="100%"></div></div>

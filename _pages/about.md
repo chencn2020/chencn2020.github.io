@@ -25,6 +25,11 @@ redirect_from:
 # 📝 Publications 
 
 <div class="year-badge">
+    <b>2027 🐐</b>
+</div>
+{% include_relative publications/2026-12-03-Q-Seg.md %}
+
+<div class="year-badge">
     <b>2026 🐎</b>
 </div>
 {% include_relative publications/2024-11-15-SEAGULL.md %}
@@ -54,6 +59,8 @@ redirect_from:
 >  🌟 The full publication list is on <a href="https://scholar.google.com/citations?user=ozllxV4AAAAJ"><img src="https://img.shields.io/badge/Google%20Scholar-white?style=flat&logo=Google%20Scholar" style="max-width 100%; height: auto;"></a>.
 
 {% include_relative includes/projects.md %}
+
+{% include_relative includes/talks.md %}
 
 {% include_relative includes/honors.md %}
 
