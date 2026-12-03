@@ -25,13 +25,9 @@ redirect_from:
 # 📝 Publications 
 
 <div class="year-badge">
-    <b>2027 🐐</b>
-</div>
-{% include_relative publications/2026-12-03-Q-Seg.md %}
-
-<div class="year-badge">
     <b>2026 🐎</b>
 </div>
+{% include_relative publications/2026-12-03-Q-Seg.md %}
 {% include_relative publications/2024-11-15-SEAGULL.md %}
 {% include_relative publications/2026-01-17-promptiqa_plus.md %}
 
