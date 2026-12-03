@@ -1,7 +1,7 @@
 
 <div class='paper-box'>
 <div class='paper-box-image-text'>
-<div class='paper-box-image'><div><div class="badge">Under Review</div><img src='images/publications/Promptiqa_plus.png' alt="sym" width="100%"></div></div>
+{% include publication-figure.html image="Promptiqa_plus.png" badge="Under Review" caption="PromptIQA+ architecture" alt="PromptIQA+ uses image-score examples to predict quality under different assessment requirements." %}
 
 <div class='paper-box-text' markdown="1">
 <div style="margin-bottom: 5px; font-size:1.2em">

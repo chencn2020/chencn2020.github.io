@@ -1,0 +1,10 @@
+{% assign image_url = include.image | prepend: "images/publications/" %}
+<div class="paper-box-image">
+  <a class="publication-figure image-popup{% if include.portrait %} portrait-figure{% endif %}"
+     href="{{ image_url | escape }}" title="{{ include.caption | escape }}"
+     aria-label="Enlarge {{ include.caption | escape }}">
+    <span class="badge">{{ include.badge | escape }}</span>
+    <img src="{{ image_url | escape }}" width="100%" alt="{{ include.alt | escape }}">
+    <i class="fas fa-search-plus" aria-hidden="true"></i>
+  </a>
+</div>

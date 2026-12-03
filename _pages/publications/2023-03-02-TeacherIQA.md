@@ -2,7 +2,7 @@
 <span class="anchor" id="teacheriqa"></span>
 <div class='paper-box'>
 <div class='paper-box-image-text'>
-<div class='paper-box-image'><div><div class="badge">ACCV 2022</div><img src='images/publications/teacherIQA.png' alt="sym" width="100%"></div></div>
+{% include publication-figure.html image="teacherIQA.png" badge="ACCV 2022" caption="TeacherIQA architecture" alt="An image restoration teacher guides a student network to predict image quality." %}
 
 <div class='paper-box-text' markdown="1">
 <div style="margin-bottom: 5px; font-size:1.2em">
