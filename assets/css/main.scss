@@ -69,6 +69,34 @@
         max-width: 100%;
         order: 1;
     }
+
+    .portrait-figure {
+        position: relative;
+        width: 100%;
+        max-width: 400px;
+
+        a {
+            display: block;
+            cursor: zoom-in;
+        }
+
+        img {
+            display: block;
+            box-sizing: border-box;
+            width: 100%;
+            height: auto;
+            aspect-ratio: 4 / 3;
+            padding: 1.65rem .5rem .5rem;
+            background: white;
+            object-fit: contain;
+        }
+
+        .fa-search-plus {
+            position: absolute;
+            right: .5rem;
+            bottom: .5rem;
+        }
+    }
     
     @include breakpoint($medium) {
         .paper-box-image{
@@ -88,6 +116,11 @@
     }
 
 
+}
+
+img.mfp-img[src*="images/publications/Q-Seg.png"] {
+    background: white;
+    background-clip: content-box;
 }
 
 $scroll_offset : 2em;
