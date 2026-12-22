@@ -12,7 +12,11 @@ class ScholarPages:
     """Use scholarly's parser without its unbounded retries on HTTP 403."""
 
     def _get_soup(self, path):
-        response = requests.get("https://scholar.google.com" + path, timeout=(5, 20))
+        response = requests.get(
+            "https://scholar.google.com" + path,
+            headers={"User-Agent": "ZewenChenHomepage/1.0 (+https://zwchen.top/)"},
+            timeout=(15, 30),
+        )
         response.raise_for_status()
         soup = BeautifulSoup(response.text.replace("\xa0", " "), "html.parser")
         if not soup.select_one("#gsc_a_b"):
