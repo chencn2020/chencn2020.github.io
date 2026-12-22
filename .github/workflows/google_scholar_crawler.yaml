@@ -2,7 +2,6 @@ name: Get Citation Data
 
 on:
   workflow_dispatch:
-  page_build:
   schedule:
     - cron: '17 8 * * *'
 
@@ -13,7 +12,7 @@ concurrency: google-scholar-stats
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: macos-latest
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v7
