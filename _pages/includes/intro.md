@@ -9,7 +9,7 @@ Before that, I got my bachelor’s degree from Beijing Jiaotong University (BJTU
 </p>
 
 <p style="text-indent: 1em;">
-I'd like to solve practical challenges motivated by real-world industrial problems, and have published some papers at the top international venues (ECCV, CVPR, IJCV, etc.) <a href='https://scholar.google.com/citations?user=ozllxV4AAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>.
+I'd like to solve practical challenges motivated by real-world industrial problems, and have published some papers at the top international venues (ECCV, CVPR, IJCV, TIP, etc.) <a href='https://scholar.google.com/citations?user=ozllxV4AAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>.
 </p>
 
 💡My research interests include:

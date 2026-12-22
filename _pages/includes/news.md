@@ -40,7 +40,7 @@
       <span class="news-sep">-</span>
       <span class="news-tag news-tag--industry"><i class="fas fa-industry" aria-hidden="true"></i>Industry:</span>
     </span>
-    <span class="news-text">Our IQA solution has been deployed at <strong><a class="news-venue" href="#oppo-projects" target="_self">OPPO</a></strong> in practical production. It transforms assessment from a subjective process into an objective one and reduces the evaluation workload from approximately <strong>two person-days</strong> to <strong>0.1 person-days</strong>.</span>
+    <span class="news-text">Our IQA solution has been deployed at <strong>OPPO</strong> in practical production. It transforms assessment from a subjective process into an objective one and reduces the evaluation workload from approximately <strong>two person-days</strong> to <strong>0.1 person-days</strong>.</span>
   </li>
   <li class="news-timeline__item">
     <span class="news-meta">

@@ -9,7 +9,7 @@
 title                    : "Zewen Chen"
 description              : "PhD student (expected to graduate in 06/2027)"
 repository               : "chencn2020/chencn2020.github.io"
-google_scholar_stats_use_cdn : true
+google_scholar_stats_use_cdn : false
 
 # google analytics
 google_analytics_id      :  G-JEMTG673ZL # get google_analytics_id from https://analytics.google.com/analytics/
