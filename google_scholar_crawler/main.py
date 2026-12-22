@@ -3,7 +3,21 @@ import os
 from datetime import datetime, timezone
 from pathlib import Path
 
-from scholarly import scholarly
+import requests
+from bs4 import BeautifulSoup
+from scholarly.author_parser import AuthorParser
+
+
+class ScholarPages:
+    """Use scholarly's parser without its unbounded retries on HTTP 403."""
+
+    def _get_soup(self, path):
+        response = requests.get("https://scholar.google.com" + path, timeout=(5, 20))
+        response.raise_for_status()
+        soup = BeautifulSoup(response.text.replace("\xa0", " "), "html.parser")
+        if not soup.select_one("#gsc_a_b"):
+            raise ValueError("Google Scholar did not return a publication list")
+        return soup
 
 
 def main():
@@ -11,8 +25,10 @@ def main():
     if not scholar_id:
         raise ValueError("GOOGLE_SCHOLAR_ID is empty")
 
-    author = scholarly.search_author_id(scholar_id)
-    scholarly.fill(author, sections=["basics", "indices", "counts", "publications"])
+    # Parse all sections from the same page, fetching more only for pagination.
+    parser = AuthorParser(ScholarPages())
+    author = parser.get_author(scholar_id)
+    parser.fill(author, sections=["basics", "indices", "counts", "publications"])
     citations = author.get("citedby")
     if not isinstance(citations, int) or citations < 0 or not author.get("publications"):
         raise ValueError("Incomplete Google Scholar profile, refusing to publish")
